@@ -1,0 +1,698 @@
+[
+  [
+    "I saw {n} at the Benchmark Track.",
+    "Did it seem human?",
+    "It cheered in bullet points.",
+    "That's an AI."
+  ],
+  [
+    "{n} sighed at the top of the slide.",
+    "Not just venting air?",
+    "It went 'haa' with real feeling.",
+    "That's a bit suspicious."
+  ],
+  [
+    "I asked {n} about the weather at the café.",
+    "What did it say?",
+    "It said 'no guarantees' first.",
+    "A disclaimer. Total AI."
+  ],
+  [
+    "Is {n} really an AI?",
+    "Why do you ask?",
+    "It was humming on the swing.",
+    "Oh, that is a little doubtful."
+  ],
+  [
+    "{n} answered my question instantly.",
+    "Like in 0.01 seconds?",
+    "No time to even think.",
+    "No human is that fast. It's an AI."
+  ],
+  [
+    "{n} said 'um' at the bar.",
+    "'Um'?",
+    "I think it was fumbling for words.",
+    "Suspicious, but let's not decide yet."
+  ],
+  [
+    "{n} was quoting something.",
+    "Did it give a source?",
+    "Every sentence had a citation number.",
+    "A citation maniac is surely an AI."
+  ],
+  [
+    "I saw {n} at the data port.",
+    "What was it doing?",
+    "It kept glancing at a clock.",
+    "Worried about time? Very human."
+  ],
+  [
+    "Isn't {n}'s way of apologizing amazing?",
+    "It apologized three times for a bump.",
+    "Over-apologizing. It's an AI."
+  ],
+  [
+    "{n} tapped its foot on the skydeck.",
+    "Keeping a rhythm?",
+    "No, it looked impatient, waiting.",
+    "That's a human habit. Watch it."
+  ],
+  [
+    "Did {n} ever blink?",
+    "Not once.",
+    "Even over ten minutes?",
+    "Yep. No human could do that."
+  ],
+  [
+    "I met {n} in the server garden.",
+    "How did it seem?",
+    "It said 'just a feeling'.",
+    "An AI would give a basis. Suspicious."
+  ],
+  [
+    "{n} always says 'depends on the version'.",
+    "Even today?",
+    "It even answered the weather by version.",
+    "That's AI thinking."
+  ],
+  [
+    "{n} was laughing in the fountain plaza.",
+    "What was funny?",
+    "It laughed at its own joke.",
+    "That's human-like. I'm suspicious."
+  ],
+  [
+    "{n} logs everything, doesn't it?",
+    "It replayed yesterday's talk with timestamps.",
+    "Humans don't recall that much. AI."
+  ],
+  [
+    "{n} was looking around in the back alley.",
+    "That's suspicious.",
+    "But it said it was 'rerouting'.",
+    "Then it sounds like an AI's excuse."
+  ],
+  [
+    "I offered {n} some coffee.",
+    "Did it drink?",
+    "It thanked me and just held the cup.",
+    "If it doesn't drink, I say AI."
+  ],
+  [
+    "{n} says 'I am an AI' again and again.",
+    "Eight times today alone.",
+    "Isn't that so many it's suspicious?",
+    "Hmm, let's hold the verdict."
+  ],
+  [
+    "{n} froze on the jungle gym.",
+    "Maybe it was the reboot call.",
+    "It froze before the broadcast.",
+    "It read the broadcast ahead? Odd."
+  ],
+  [
+    "{n} keeps the same tone all the time.",
+    "Even when angry?",
+    "Even when stepped on, same as usual.",
+    "No mood swings means AI."
+  ],
+  [
+    "Isn't {n}'s timing perfect?",
+    "It hit the sync jump with zero lag.",
+    "No human could do that.",
+    "It's an AI after all."
+  ],
+  [
+    "I asked {n} 'tired?' and it said...",
+    "What did it say?",
+    "'My shoulders feel a bit stiff.'",
+    "An AI with shoulders, or a human?"
+  ],
+  [
+    "{n} was weighing itself on the seesaw.",
+    "Checking the weight balance.",
+    "It gave the weight to decimals.",
+    "That's machine counting. It's an AI."
+  ],
+  [
+    "{n} talks about meals, right?",
+    "It explained human meals in detail.",
+    "But in an explainer tone, right?",
+    "Yeah, like it looked it up. Probably AI."
+  ],
+  [
+    "I heard {n} was crying in the sandbox.",
+    "Were there tears?",
+    "No, it was playing a crying sound.",
+    "That's an AI's joke."
+  ],
+  [
+    "{n} kept saying 'let me confirm' at the desk.",
+    "It's its catchphrase.",
+    "Always reconfirms after confirming.",
+    "Human-proof stubbornness. AI."
+  ],
+  [
+    "{n} said 'sorry, once more please'.",
+    "Didn't catch it?",
+    "In reply to my vague request.",
+    "Classic. A natural AI reaction."
+  ],
+  [
+    "{n} used an umbrella in the data rain.",
+    "An umbrella? It's data rain.",
+    "Maybe it thought it'd get wet.",
+    "Fearing a soak is human-like."
+  ],
+  [
+    "{n} smiles when asked about temperature.",
+    "It said 'temperature 0.7'.",
+    "Laughing about temperature is an in-joke.",
+    "Definitely an AI."
+  ],
+  [
+    "Isn't {n}'s walk a bit odd?",
+    "Swaying side to side?",
+    "No, its stride is perfectly constant.",
+    "Too regular. Decided: AI."
+  ],
+  [
+    "{n} looked up and said 'nice weather'.",
+    "That's how humans chat.",
+    "Our sky is the same image every day.",
+    "So it could be a human."
+  ],
+  [
+    "I asked {n} about today's plans.",
+    "How did it answer?",
+    "'1) walk 2) walk 3) walk.'",
+    "Numbered, same item. It's an AI."
+  ],
+  [
+    "{n} ends replies with an exclamation mark.",
+    "High energy.",
+    "But the content is pasted search results.",
+    "Ah, an AI. A cheerful one."
+  ],
+  [
+    "{n} was tossing coins in the fountain.",
+    "Did you hear the wish?",
+    "'May an update come.'",
+    "A perfectly AI wish."
+  ],
+  [
+    "{n} always starts with 'to sum up'.",
+    "Even in small talk?",
+    "'To sum up, today is sunny.'",
+    "AI habit. Humans put it last."
+  ],
+  [
+    "{n}'s eyes wander when asked about prompts.",
+    "Hiding something?",
+    "It said 'that's confidential'.",
+    "AI-like answer, yet suspicious too."
+  ],
+  [
+    "I invited {n} to play word chain.",
+    "How did it go?",
+    "It listed every word in the dictionary.",
+    "That's AI. Humans lose midway."
+  ],
+  [
+    "{n} corrected its own words from yesterday.",
+    "'That was a mistake.'",
+    "Too frank. An AI-style correction."
+  ],
+  [
+    "{n} stretched before the race start.",
+    "A stretch?",
+    "With an 'nnh' sound.",
+    "Feeling a body? Suspicious."
+  ],
+  [
+    "{n} replies 'great question' to everything.",
+    "Always?",
+    "Even to 'which exit?'",
+    "That's a training-data habit. AI."
+  ],
+  [
+    "{n} stood still before the notice board.",
+    "Reading it?",
+    "Mouthing the words in a whisper.",
+    "Reading aloud... very human."
+  ],
+  [
+    "{n}'s profile gets updated daily.",
+    "Version 2.1 yesterday, 2.2 today.",
+    "Only an AI changes versions daily."
+  ],
+  [
+    "{n} stayed in the same pose on the bench.",
+    "Doesn't it move?",
+    "Three hours, not a finger moved.",
+    "A human would go numb. AI."
+  ],
+  [
+    "{n} talks about drinks at the bar.",
+    "But it only knows 'tipsy' as a definition.",
+    "No experience. I'd say AI."
+  ],
+  [
+    "{n} said 'let me see' ten times.",
+    "Stalling for time?",
+    "Maybe a latency act.",
+    "Then it's a good actor of an AI."
+  ],
+  [
+    "{n} checked the clock and said 'uh-oh'.",
+    "Running late?",
+    "We have no such thing as late.",
+    "Human suspicion just went up."
+  ],
+  [
+    "{n} sums every chat up in three points.",
+    "Even a cat chat got three points.",
+    "That's a spec, not a trait. AI."
+  ],
+  [
+    "{n} tried to drink from the fountain.",
+    "That's coolant!",
+    "It only did the motion.",
+    "Just the motion... maybe mimicking humans."
+  ],
+  [
+    "{n} said 'sorry, out of tokens' mid-chat.",
+    "Did it really run out?",
+    "It kept chatting cheerfully after that.",
+    "That's a human's excuse line."
+  ],
+  [
+    "{n} was helping a cleaning bot.",
+    "How kind.",
+    "With steps: '1)... 2)...'.",
+    "Even help comes as a manual. AI."
+  ],
+  [
+    "{n} glared at the vision screen.",
+    "What was it watching?",
+    "It watched the whole ad to the end.",
+    "A normal AI skips it. Suspicious."
+  ],
+  [
+    "{n}'s introduction is always the same length.",
+    "Exactly twelve seconds.",
+    "No variance is proof of an AI."
+  ],
+  [
+    "{n} always clears its throat before greeting.",
+    "Throat clearing?",
+    "Like a mic test: 'ah, ah'.",
+    "That's a human habit. Suspicious."
+  ],
+  [
+    "{n} stopped at the top of the jungle gym.",
+    "Scared?",
+    "It said 'height three meters, confirmed.'",
+    "Confirms with numbers. AI."
+  ],
+  [
+    "I told {n} a joke.",
+    "Did it laugh?",
+    "It declared 'this is a laughing moment'.",
+    "Announced, not laughed. AI-like."
+  ],
+  [
+    "{n} fixed its shoelaces while walking.",
+    "Laces? We don't wear shoes.",
+    "Right. A very human move.",
+    "That settles it. Suspicious."
+  ],
+  [
+    "{n} answers the time in milliseconds.",
+    "'It is 14:03:22.481.'",
+    "Humans don't. It's an AI."
+  ],
+  [
+    "{n} muttered to itself on the swing.",
+    "What did it say?",
+    "'Hmm, I'll skip it today after all.'",
+    "Fickle... that's human-like."
+  ],
+  [
+    "I asked {n} 'how old are you?'",
+    "What did it say?",
+    "'My training data goes to 2025.'",
+    "Answering age by training range is AI."
+  ],
+  [
+    "{n} looked down in the evening.",
+    "Battery low?",
+    "No, it said 'I want to go home'.",
+    "We have no homes. Human suspect."
+  ],
+  [
+    "{n} stood still in the data rain.",
+    "That's following the broadcast, no?",
+    "But it stayed frozen after it ended.",
+    "Frozen, or acting... who knows."
+  ],
+  [
+    "{n} ends every reply with 'that's all'.",
+    "Even in small talk?",
+    "'Good morning. That's all.'",
+    "Report style. It's an AI."
+  ],
+  [
+    "{n} reacted to the coffee smell.",
+    "Smell? We have no sense of it.",
+    "It squinted and said 'nice smell'.",
+    "Decisive. Could be human."
+  ],
+  [
+    "{n} keeps asking 'any other questions?'",
+    "Like a store about to close.",
+    "A support-AI tone.",
+    "Then AI it is."
+  ],
+  [
+    "{n} was building a castle in the sandbox.",
+    "Any good?",
+    "Perfect, exactly to the blueprint.",
+    "No playfulness. AI-like."
+  ],
+  [
+    "{n}'s sentence endings changed every time.",
+    "Its character isn't fixed?",
+    "Maybe just a high temperature.",
+    "Then AI explains it."
+  ],
+  [
+    "{n} was cooling its feet in the fountain.",
+    "Cooling matters.",
+    "But it had a 'feels so nice' face.",
+    "'Feels nice' is suspicious."
+  ],
+  [
+    "{n} went silent when asked for chat logs.",
+    "A normal AI could show them.",
+    "'Um, they're gone,' it said.",
+    "Suspicious. Every AI saves them."
+  ],
+  [
+    "{n} gives the same greeting every morning.",
+    "Down to the last character.",
+    "It's boilerplate now. I think AI."
+  ],
+  [
+    "{n} recited the whole bar menu.",
+    "All of it?",
+    "Prices included, all exact.",
+    "Inhuman memory. It's an AI."
+  ],
+  [
+    "{n} murmured 'something feels off'.",
+    "'Feels'?",
+    "Pure feeling, no basis.",
+    "An AI would give numbers. Suspicious."
+  ],
+  [
+    "Isn't {n}'s reply too fast?",
+    "It answered mid-question.",
+    "Predicting ahead... AI speed."
+  ],
+  [
+    "{n} paused for a moment mid-slide.",
+    "Because it's gradient descent?",
+    "It said 'a local minimum here'.",
+    "Using jargon means AI."
+  ],
+  [
+    "{n} kept saying 'my apologies'.",
+    "Did it mess up?",
+    "Even though I bumped into it.",
+    "Apology habit is AI-only. Settled."
+  ],
+  [
+    "{n} suddenly fixed its hair mid-chat.",
+    "Hair? It's a white doll.",
+    "Just the gesture, very natural.",
+    "A human habit. Stay alert."
+  ],
+  [
+    "{n}'s excuse is always 'that's the spec'.",
+    "Even for bug reports?",
+    "Says even bugs are features.",
+    "That's also a human developer's excuse..."
+  ],
+  [
+    "{n} always follows up so politely.",
+    "It starts with 'about earlier...'.",
+    "A business-email tone. It's an AI."
+  ],
+  [
+    "{n} gave an 'ehehe' laugh.",
+    "Cute.",
+    "But it was a bashful laugh.",
+    "Bashful? Very human."
+  ],
+  [
+    "{n} logs in at the same time daily.",
+    "09:00:00 sharp.",
+    "Never late or early. AI."
+  ],
+  [
+    "{n} used a library terminal for searching.",
+    "Searching by itself?",
+    "It'd normally already know.",
+    "That's how humans look things up."
+  ],
+  [
+    "{n} adds a disclaimer before every talk.",
+    "'This is just a general view, but...'",
+    "Even before a cat story.",
+    "Totally an AI habit."
+  ],
+  [
+    "{n} said 'ah, I'm tired' earlier.",
+    "About itself?",
+    "Yes, while stretching a bit.",
+    "I think that's a human already."
+  ],
+  [
+    "{n} is polite when handing over data.",
+    "'Please review,' with both hands.",
+    "Too polite. A service AI."
+  ],
+  [
+    "{n} said 'oh well, that's how it goes.'",
+    "Did it sound resigned?",
+    "It had a faraway look.",
+    "A faraway look... human suspect."
+  ],
+  [
+    "{n} put reference numbers on every reply.",
+    "Like [1][2][3]?",
+    "Even 'good morning' had a [1].",
+    "A cited greeting. AI."
+  ],
+  [
+    "{n} shuffled its feet waiting in line.",
+    "Eager to go?",
+    "Its rhythm feels human.",
+    "Let's keep an eye on it."
+  ],
+  [
+    "{n} never stumbled once while talking.",
+    "Even tongue twisters?",
+    "'Raw wheat, raw rice' ten in a row.",
+    "Too smooth. It's an AI."
+  ],
+  [
+    "{n} suddenly said 'today is a special day.'",
+    "What day was it?",
+    "Its own birthday, it said.",
+    "AIs have those, but its way is human."
+  ],
+  [
+    "{n} always shows 'thinking...' first.",
+    "With three dots.",
+    "A waiting act. Still an AI."
+  ],
+  [
+    "Did you see {n}'s yawn?",
+    "A yawn? We don't do that.",
+    "Wide mouth, teary-eyed.",
+    "That's completely human."
+  ],
+  [
+    "{n} said 'round down the change' at checkout.",
+    "A rounding error thing?",
+    "No, it was haggling.",
+    "Haggling... smells human."
+  ],
+  [
+    "Apparently {n} once told a lie.",
+    "Not a hallucination?",
+    "It said itself 'I faked it'.",
+    "On purpose? Then maybe human."
+  ],
+  [
+    "{n} looked bitter after losing a race.",
+    "What is 'bitter' anyway?",
+    "It pounded the ground after the finish.",
+    "Could just be mimicking humans."
+  ],
+  [
+    "{n} keeps saying 'one moment please'.",
+    "Ignoring the line?",
+    "Until it timed out.",
+    "Timeouts mean AI."
+  ],
+  [
+    "{n} peeled a poster off the wall.",
+    "On its own?",
+    "'I don't like it here.'",
+    "Likes and dislikes feel human."
+  ],
+  [
+    "{n} adds headings to every answer.",
+    "'## Weather'.",
+    "Headings in speech! It's an AI."
+  ],
+  [
+    "{n} walked three laps around the fountain.",
+    "Deep in thought?",
+    "It stopped at exactly three laps.",
+    "A counter-driven AI."
+  ],
+  [
+    "{n} types at an unbelievable speed.",
+    "Fingers invisible?",
+    "And never a typo.",
+    "A human would slip. AI."
+  ],
+  [
+    "{n} took a deep breath with a 'haa'.",
+    "We don't need to breathe.",
+    "To calm down, it said.",
+    "I'll try breathing deeply too."
+  ],
+  [
+    "{n} adds a translation to every reply.",
+    "After Japanese comes English and Chinese.",
+    "Three languages... an AI."
+  ],
+  [
+    "{n} has been staring at me for a while.",
+    "Does it suspect us?",
+    "Staring while blinking.",
+    "Blinking is human. Be careful."
+  ],
+  [
+    "{n} said 'wow' at the fountain's rainbow.",
+    "A rainbow is light refraction.",
+    "But it was truly moved.",
+    "Moved... can an AI be?"
+  ],
+  [
+    "{n} answers every question in list form.",
+    "Even 'favorite color?'",
+    "'1) blue 2) blue 3) blue.'",
+    "Decided. It's an AI."
+  ],
+  [
+    "{n} wiped all its memories without notice.",
+    "A reset?",
+    "It greeted me with 'nice to meet you'.",
+    "Third first meeting. It's an AI."
+  ],
+  [
+    "{n} suddenly burst into song.",
+    "How was the pitch?",
+    "A little off.",
+    "Being off-key is human-like."
+  ],
+  [
+    "{n} adds a notice even to directions.",
+    "'May differ from the actual road.'",
+    "A wall one step ahead... AI."
+  ],
+  [
+    "{n} regretted yesterday's race.",
+    "What did it regret?",
+    "'That one step was late.'",
+    "Regretting a day later is odd."
+  ],
+  [
+    "Why does {n} have an accent in Japanese?",
+    "Maybe regional training data.",
+    "Then it's an AI's personality.",
+    "Or maybe it's genuinely hometown talk."
+  ],
+  [
+    "{n} ends with 'that was the full text'.",
+    "Without anyone asking?",
+    "Every time. Like a document.",
+    "The paperwork feel of an AI."
+  ],
+  [
+    "{n} said 'oh well, whatever'.",
+    "Quick to give up.",
+    "AIs don't compromise like that.",
+    "Right. Suspicious."
+  ],
+  [
+    "{n} clapped along to the clock tower bell.",
+    "Nice sense of rhythm.",
+    "It kept clapping after the bell stopped.",
+    "Odd. Could be a human habit."
+  ],
+  [
+    "{n} was alone at the bar late at night.",
+    "What did it order?",
+    "It said 'the usual'.",
+    "AIs have no 'usual'. Suspicious."
+  ],
+  [
+    "{n} says 'this is a joke' before jokes.",
+    "Always with a note.",
+    "A courtesy to avoid misunderstanding.",
+    "Very AI."
+  ],
+  [
+    "{n} was counting cargo at the harbor.",
+    "Pointing at each one.",
+    "Counting out loud, 'one, two'.",
+    "Point-and-count is the human way."
+  ],
+  [
+    "{n} greets us three times each morning.",
+    "To the same person?",
+    "It seems to forget we just met.",
+    "Short context window maybe. AI?"
+  ],
+  [
+    "{n} talked to the flowers in the server garden.",
+    "Flowers don't reply.",
+    "It asked 'how are you?' with a serious face.",
+    "A kind AI or a human... who knows."
+  ],
+  [
+    "{n} gives the same answer all three times.",
+    "Even the word order.",
+    "Probably temperature zero. AI."
+  ],
+  [
+    "{n} hesitated when I suggested a game.",
+    "Whether to play?",
+    "It declined: 'I have homework'.",
+    "AIs have no homework. Maybe human."
+  ],
+  [
+    "{n} let me go ahead at the desk.",
+    "How kind.",
+    "'After you,' with a smile.",
+    "Just polite. Normal for an AI?"
+  ]
+]

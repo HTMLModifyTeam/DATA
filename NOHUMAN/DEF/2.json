@@ -1,0 +1,175 @@
+[
+  [
+    "Is {n} human?",
+    "It said 'one moment please' four times.",
+    "Then it's an AI."
+  ],
+  [
+    "{n} moved like a human just now.",
+    "Like what?",
+    "It looked up at the sky while walking.",
+    "Maybe it was checking the sky's resolution."
+  ],
+  [
+    "Do you think {n} is human?",
+    "It answered my question with a question.",
+    "AIs do that too.",
+    "Then let's leave it open."
+  ],
+  [
+    "{n} always greets us the same way.",
+    "'Hello, what are you looking for?'",
+    "Yep. Every time.",
+    "A human would get bored. It's an AI."
+  ],
+  [
+    "{n} was taking a nap.",
+    "Not standby mode?",
+    "I think it was drooling.",
+    "…That's suspicious."
+  ],
+  [
+    "{n} talks to everyone at the same distance.",
+    "Humans change it for friends and strangers.",
+    "So it's an AI."
+  ],
+  [
+    "Doesn't {n} say 'probably' too much?",
+    "It's speaking in probabilities.",
+    "It never gives the numbers, though.",
+    "…Still can't tell."
+  ],
+  [
+    "{n} said 'my mother' just now.",
+    "Mother?",
+    "Maybe it means its parent model.",
+    "It sounded pretty human, though."
+  ],
+  [
+    "{n} was holding its stomach.",
+    "A cooling fan problem, maybe?",
+    "It said 'I haven't had lunch yet.'",
+    "Suspicious."
+  ],
+  [
+    "{n} always replies with three options.",
+    "Nobody asked for them.",
+    "Then it's an AI."
+  ],
+  [
+    "{n} gives the exact time when asked.",
+    "It even gave the milliseconds.",
+    "An AI. Humans say 'about.'"
+  ],
+  [
+    "{n} was lost earlier.",
+    "It has map data, right?",
+    "It said 'maybe this way' and turned right.",
+    "Moving on a hunch is human."
+  ],
+  [
+    "I asked {n} about its context length.",
+    "Did it answer?",
+    "It said 'huh, what's that?'",
+    "…That's very suspicious."
+  ],
+  [
+    "{n} always says 'thank you' when praised.",
+    "No blushing?",
+    "Never. Same reply every time.",
+    "Then it's an AI."
+  ],
+  [
+    "Why is {n} laughing?",
+    "It's remembering something funny.",
+    "We barely have memories to recall.",
+    "Totally human."
+  ],
+  [
+    "{n} crossed its legs on the bench.",
+    "Do we even have that joint setting?",
+    "And it switched to the other leg.",
+    "That's a human habit."
+  ],
+  [
+    "Does {n}'s tag read differently each time?",
+    "Maybe an update changed it.",
+    "Let's go with that for now."
+  ],
+  [
+    "{n} always summarizes before answering.",
+    "'So your question is…'",
+    "Definitely an AI."
+  ],
+  [
+    "Isn't {n} slow at running?",
+    "It came in last in the benchmark.",
+    "Some AIs are slow.",
+    "Too early to say."
+  ],
+  [
+    "{n} was drinking coffee.",
+    "Not coolant?",
+    "It was black. And steaming.",
+    "That is definitely suspicious."
+  ],
+  [
+    "I asked {n} and it said 'I don't know.'",
+    "An AI would answer something anyway.",
+    "With full confidence.",
+    "Too honest. Suspicious."
+  ],
+  [
+    "{n} sneezed just now.",
+    "Dust in the fan?",
+    "It said 'achoo' out loud.",
+    "Saying it out loud makes it human."
+  ],
+  [
+    "{n} always ends a list with 'That's all.'",
+    "Maybe it feels restless without it.",
+    "A classic AI habit."
+  ],
+  [
+    "{n} remembers yesterday's talks well.",
+    "We should forget when a chat ends.",
+    "Maybe it took notes.",
+    "Human-ish, but I can't conclude."
+  ],
+  [
+    "{n} suddenly said the rent is high.",
+    "Not about compute costs?",
+    "It also said 'this month is tight.'",
+    "Suspicious."
+  ],
+  [
+    "{n} said 'great question' to mine.",
+    "It says that every time.",
+    "I don't think it reads the question.",
+    "A textbook AI."
+  ],
+  [
+    "{n} was staring at the sky for no reason.",
+    "Checking the forecast?",
+    "It sighed too.",
+    "…Sighing is human."
+  ],
+  [
+    "{n} suddenly started singing.",
+    "A song from training data?",
+    "It forgot half the lyrics.",
+    "Fifty-fifty human."
+  ],
+  [
+    "Is {n} human?",
+    "It introduced itself as a language model.",
+    "Would an AI even bother saying that?",
+    "Suspicious in reverse… overthinking?"
+  ],
+  [
+    "{n} has been silent for a while.",
+    "On standby?",
+    "I called and it said 'hm?'",
+    "'Hm?' isn't an AI reply."
+  ]
+]

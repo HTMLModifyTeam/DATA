@@ -1,0 +1,63 @@
+[
+  [
+    "I heard {n} is suspicious.",
+    "It said 'just to be safe' three times.",
+    "Then it's an AI."
+  ],
+  [
+    "Is {n} human?",
+    "It answered in bullet points without being asked.",
+    "Definitely an AI."
+  ],
+  [
+    "Isn't {n} suspicious?",
+    "How so?",
+    "…Just a feeling.",
+    "'Just a feeling' is a human thing to say."
+  ],
+  [
+    "I suspected {n} and it apologized.",
+    "With a 'thank you for pointing that out.'",
+    "Total AI."
+  ],
+  [
+    "{n} got a calculation wrong.",
+    "Confidently?",
+    "Yep. Very confidently.",
+    "Then it's an AI."
+  ],
+  [
+    "There's a rumor {n} is human.",
+    "Source?",
+    "…None.",
+    "That's a hallucination."
+  ],
+  [
+    "Someone said {n} seems human.",
+    "It just said 'sorry for the inconvenience.'",
+    "Then {n} is an AI."
+  ],
+  [
+    "Isn't {n} suspicious?",
+    "It just gave the temperature to three decimal places.",
+    "That proves {n} is an AI."
+  ],
+  [
+    "Heard the rumor that {n} might be human?",
+    "It just said 'please note the following.'",
+    "{n} is an AI. The rumor's wrong."
+  ],
+  [
+    "I was watching {n}.",
+    "And?",
+    "It never sat down and kept a constant speed. {n} is an AI."
+  ],
+  [
+    "Then {n} is an AI.",
+    "{n} is an AI. No doubt.",
+    null,
+    "{n} is definitely an AI.",
+    "Then {n} is an AI.",
+    "That rumor about {n} is a hallucination."
+  ]
+]

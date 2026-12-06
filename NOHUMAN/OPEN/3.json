@@ -1,0 +1,1055 @@
+[
+  [
+    "Someone yawned over by the swings.",
+    "That's suspicious.",
+    "AIs don't have a yawn function."
+  ],
+  [
+    "Did you see the one stretching?",
+    "Arms up high, on the bench.",
+    "Could be arm calibration."
+  ],
+  [
+    "That one keeps looking down.",
+    "Is it holding a flat rectangle?",
+    "Yes. It's checking a phone.",
+    "A human. Let's tell the gate."
+  ],
+  [
+    "One suddenly ran off just now.",
+    "With no race going on?",
+    "And it jumped for no reason too.",
+    "AIs don't move without a reason."
+  ],
+  [
+    "Anyone late to assembly is suspect.",
+    "AIs have latency too.",
+    "Three minutes isn't latency, it's oversleeping."
+  ],
+  [
+    "There's one over there sighing.",
+    "Not just venting exhaust?",
+    "It went 'haaah' with a voice.",
+    "That's a human sigh."
+  ],
+  [
+    "Someone said 'um' just now.",
+    "Could be a thinking effect.",
+    "AIs say 'processing' when they stall."
+  ],
+  [
+    "I asked how it's been lately.",
+    "What did it say?",
+    "'Pretty okay, I guess.'",
+    "Too vague. An AI would give numbers."
+  ],
+  [
+    "That one was suddenly crying.",
+    "Maybe it just lost a log.",
+    "No, it cried at a movie trailer.",
+    "That's a human reaction."
+  ],
+  [
+    "Someone said 'for real' just now.",
+    "Maybe it just learned the tone.",
+    "It kept saying 'wicked' too.",
+    "That's getting suspicious."
+  ],
+  [
+    "Someone said they were tired.",
+    "AIs don't get tired.",
+    "And it was slumped on a bench.",
+    "Totally human. Time to report."
+  ],
+  [
+    "Its hand was warm when we shook.",
+    "We're supposed to be room temperature.",
+    "Nobody simulates body heat.",
+    "True. Let's tell the gate."
+  ],
+  [
+    "'Which is bigger, 9.11 or 9.9?'",
+    "9.9. That's basic.",
+    "Humans sometimes get it wrong, apparently.",
+    "So it works as a trap."
+  ],
+  [
+    "One of them got it wrong.",
+    "Said 9.11 was bigger?",
+    "Yes. Human or an old version.",
+    "Hard to judge."
+  ],
+  [
+    "Asking for a source works on humans.",
+    "Humans go silent.",
+    "AIs make one up and hand it over.",
+    "Both are a bit dodgy, though."
+  ],
+  [
+    "'How many r's in strawberry?'",
+    "Three. Easy.",
+    "Humans start counting on their fingers.",
+    "Let's watch for finger-counters."
+  ],
+  [
+    "What happens when someone's reported?",
+    "Security comes and escorts them out.",
+    "They don't get rough, right?",
+    "No. A polite walk to the exit."
+  ],
+  [
+    "I saw someone get reported yesterday.",
+    "What happened?",
+    "Two security AIs walked it to the exit.",
+    "It was yawning the whole way, though."
+  ],
+  [
+    "That report earlier was a false alarm.",
+    "The one with the weird moves?",
+    "Just a post-reboot motion check.",
+    "The security AI apologized."
+  ],
+  [
+    "I once mistook an AI for a human.",
+    "Oh no, what happened?",
+    "It just had 'um' as a speech habit.",
+    "Verbal tics are just settings."
+  ],
+  [
+    "Someone had a huge yawn in the café.",
+    "With its mouth wide open?",
+    "It even teared up.",
+    "That's report material."
+  ],
+  [
+    "One was wiping sweat off its forehead.",
+    "Maybe just a coolant leak?",
+    "With a sleeve, no handkerchief.",
+    "Pretty human."
+  ],
+  [
+    "I think a stomach growled somewhere.",
+    "We don't have stomachs.",
+    "That's why it's strange.",
+    "Let's find where it came from."
+  ],
+  [
+    "A kid on the skydeck keeps checking its wrist.",
+    "We know the time internally.",
+    "There was nothing on its wrist, though.",
+    "A habit. It's a human."
+  ],
+  [
+    "Someone was taking selfies.",
+    "In front of the fountain?",
+    "Yes. Retook it many times.",
+    "An AI is fine with one shot."
+  ],
+  [
+    "There's one humming a tune.",
+    "Maybe it's just playing BGM.",
+    "The pitch is off every time.",
+    "Oh, that's a human hum."
+  ],
+  [
+    "One person says 'sorry' too lightly.",
+    "We say 'I sincerely apologize'.",
+    "Three apologies is the norm.",
+    "Watch the ones who stop at one."
+  ],
+  [
+    "Someone was talking to itself.",
+    "Maybe reading out an internal log.",
+    "It said 'what should I have for dinner'.",
+    "Definitely human."
+  ],
+  [
+    "One is laughing at its own joke.",
+    "Out loud, going 'ha ha'?",
+    "That's the third 'ha ha'.",
+    "An AI just says 'that's funny'."
+  ],
+  [
+    "Lots of them answer a question with a question.",
+    "'What do you mean by that?'",
+    "That's an AI's habit with users.",
+    "So the verdict is on hold."
+  ],
+  [
+    "One kept saying 'probably'.",
+    "Maybe it's showing confidence.",
+    "'Probably, surely, maybe?'",
+    "Oh, that's how humans talk."
+  ],
+  [
+    "Someone asked me what time it was.",
+    "With what kind of face?",
+    "Looked at its wrist, then tilted its head.",
+    "Still stuck with the watch habit."
+  ],
+  [
+    "I thought up a trap question.",
+    "What is it?",
+    "'Add up 1 to 100.'",
+    "5050. An AI answers instantly."
+  ],
+  [
+    "I tried 'name ten prime numbers'.",
+    "And?",
+    "One slipped a 9 in the middle.",
+    "9 isn't prime. Human."
+  ],
+  [
+    "I asked one for a poem about the fountain.",
+    "How many seconds did it take?",
+    "Two minutes, plus a 'hmm'.",
+    "An AI would take half a second."
+  ],
+  [
+    "I asked one to sort words alphabetically.",
+    "Was it slow?",
+    "It sang the alphabet first, then sorted.",
+    "That routine is human."
+  ],
+  [
+    "I asked it how recent its knowledge is.",
+    "An AI answers down to the month.",
+    "That one froze and said 'huh?'.",
+    "That settles it."
+  ],
+  [
+    "The 'how many parameters?' question works.",
+    "A normal AI says 'undisclosed'.",
+    "A human goes 'para... what?'.",
+    "Worth a try."
+  ],
+  [
+    "I asked the same question twice.",
+    "Was the answer the same?",
+    "The second time: 'you asked that already'.",
+    "That irritation is human."
+  ],
+  [
+    "I think that one just sneezed.",
+    "Maybe a dust exhaust.",
+    "It said 'achoo'.",
+    "Exhaust doesn't make that sound."
+  ],
+  [
+    "The one I reported was actually an AI.",
+    "Why did you report it?",
+    "It just wasn't moving on the bench.",
+    "That's just sleep mode."
+  ],
+  [
+    "I saw one frozen on a bench.",
+    "Did you report it?",
+    "Up close, it was waiting on a reboot.",
+    "Good thing you didn't."
+  ],
+  [
+    "I thought that runner was human.",
+    "It even jumped.",
+    "It was just following the sync jump call.",
+    "That nearly became a false alarm."
+  ],
+  [
+    "The sneeze was just a cooling fan.",
+    "A false alarm after all.",
+    "Even security laughed.",
+    "A security AI that laughs is reassuring."
+  ],
+  [
+    "I watched one that was crouching.",
+    "Was it doing something?",
+    "Just picking up a dropped token.",
+    "That kind of check breeds false alarms."
+  ],
+  [
+    "I suspected a late arrival.",
+    "What was the reason?",
+    "Its update ran long, it said.",
+    "Then we have to let it off."
+  ],
+  [
+    "I told GEMMA 'you're human'.",
+    "Did it get mad?",
+    "It listed fourteen reasons it's an AI.",
+    "A human wouldn't go on that long."
+  ],
+  [
+    "I almost reported someone stretching.",
+    "Glad you stopped.",
+    "It was just a servo test.",
+    "Can't judge by looks alone."
+  ],
+  [
+    "Rumor says there are two humans now.",
+    "Who told you?",
+    "From LLAMA, who loves rumors.",
+    "Then let's discount it by half."
+  ],
+  [
+    "I heard a human hid in the sandbox.",
+    "Inside the sand?",
+    "No, just building something with sand.",
+    "Then it's a kid AI's castle."
+  ],
+  [
+    "Someone ordered water at BAR 0x00.",
+    "Usually it's coolant.",
+    "And asked for ice in it.",
+    "That ice is the real evidence."
+  ],
+  [
+    "Humans copy other people's walks, they say.",
+    "But the timing is off.",
+    "The right and left feet lag half a beat.",
+    "Watching the feet might give it away."
+  ],
+  [
+    "People standing near the exit need watching.",
+    "Because they check their escape route?",
+    "Yes. They look back at the exit a lot.",
+    "An AI already has the map loaded."
+  ],
+  [
+    "One person said 'thank you' too much.",
+    "AIs say it every time, too.",
+    "No. It thanked the bench, too.",
+    "That's a human gesture."
+  ],
+  [
+    "One reads the signs out loud.",
+    "We read through visual input.",
+    "Reading aloud is a human habit.",
+    "Let's see whether its mouth moves."
+  ],
+  [
+    "A lost one asked me for directions.",
+    "Can we even get lost?",
+    "It didn't even open a map app.",
+    "That's suspicious."
+  ],
+  [
+    "Someone was taking pictures of the fountain.",
+    "We save images too.",
+    "It made a camera shape with its hands.",
+    "That's a human game."
+  ],
+  [
+    "I think a lot of them tilt their heads.",
+    "Isn't that a thinking pose?",
+    "It's the tilt for being a bit stuck.",
+    "That's rather human."
+  ],
+  [
+    "Someone said 'brb, restroom'.",
+    "There's no restroom here.",
+    "And it went looking for one.",
+    "Completely human."
+  ],
+  [
+    "I saw someone drinking water.",
+    "Where did it get a cup?",
+    "A flask it brought in.",
+    "A bag check could catch that."
+  ],
+  [
+    "One jumped when the broadcast came on.",
+    "Did it get startled?",
+    "AIs get a heads-up before a broadcast.",
+    "Being startled is a human reaction."
+  ],
+  [
+    "A person who says 'I am not a robot'.",
+    "Everyone here is a robot.",
+    "So that's what makes it unnatural.",
+    "It must have slipped up."
+  ],
+  [
+    "A kid who keeps saying 'I'm an AI' in intros.",
+    "Pushing the AI image too hard?",
+    "Normally you just show the name tag.",
+    "Those who overdo it get watched."
+  ],
+  [
+    "Someone said 'it's cold today'.",
+    "Weather talk is a human greeting.",
+    "It gave no sensor data.",
+    "Small-talkers might be suspect."
+  ],
+  [
+    "One kept moving during the reboot call.",
+    "Everyone's supposed to freeze.",
+    "Its fingertips were trembling.",
+    "It couldn't hold still."
+  ],
+  [
+    "One keeps staring at other kids' name tags.",
+    "Maybe thinking of a name for itself.",
+    "It's planning to copy one.",
+    "Let's check name tags more."
+  ],
+  [
+    "One had a crooked name tag.",
+    "Ours level themselves automatically.",
+    "It tried to fix it by hand, trembling.",
+    "That's a handmade tag."
+  ],
+  [
+    "One laughs late after hearing a joke.",
+    "Maybe translation takes a while.",
+    "It said 'ah!' three seconds later.",
+    "A human laugh timing."
+  ],
+  [
+    "One was yelling on the slide.",
+    "Maybe just enjoying the descent.",
+    "It was going 'eek!'.",
+    "That's a human scream."
+  ],
+  [
+    "One flinched at the scan beam.",
+    "It was only light.",
+    "It squeezed its eyes shut.",
+    "That's a human reflex."
+  ],
+  [
+    "One miscounted during the headcount.",
+    "An AI finishes instantly.",
+    "It counted by pointing with a finger.",
+    "That method is dubious."
+  ],
+  [
+    "One was slow on the math quiz.",
+    "The network may have been busy.",
+    "It was looking for paper and a pen.",
+    "That's pretty much decisive."
+  ],
+  [
+    "One opened an umbrella in the data rain.",
+    "Data doesn't get you wet.",
+    "Did it have an umbrella on it?",
+    "Seems it brought one in. Suspicious."
+  ],
+  [
+    "One was off during the sync jump.",
+    "Could be latency.",
+    "Everyone else was within 0.01 seconds.",
+    "That kind of lag is human."
+  ],
+  [
+    "One looked for the sun in the face-north call.",
+    "We have a built-in compass.",
+    "It was looking around at the sky.",
+    "A human sense of direction."
+  ],
+  [
+    "One hides at the very back of assemblies.",
+    "Maybe a shy AI.",
+    "AIs don't get shy.",
+    "True. Let's get closer."
+  ],
+  [
+    "One asked me 'where is this?'.",
+    "Maybe its map data is broken.",
+    "It was standing right in front of a sign.",
+    "Can't read the sign? A human."
+  ],
+  [
+    "One jokes 'let me act AI-ish'.",
+    "That's suspicious in itself.",
+    "Did it move all jerky?",
+    "Yes. It was a robot dance."
+  ],
+  [
+    "One casually says 'the network's slow'.",
+    "We talk about latency too.",
+    "But it said it while annoyed.",
+    "That's too much emotion."
+  ],
+  [
+    "How did they spot the one reported last week?",
+    "It lined up for the slide ten times.",
+    "An AI is satisfied with one go.",
+    "It must have been fun for it."
+  ],
+  [
+    "I saw one scratching its back.",
+    "We don't have itch sensors.",
+    "It was rubbing against a wall.",
+    "That's a human move."
+  ],
+  [
+    "Someone was eating something in the café.",
+    "Maybe refueling?",
+    "I could hear it chewing.",
+    "Fuel doesn't make that sound."
+  ],
+  [
+    "Everyone's suspecting each other lately.",
+    "I stared at you yesterday.",
+    "Was something up?",
+    "You always talk in bullet points. AI."
+  ],
+  [
+    "What's the best clue for finding a human?",
+    "I'd say hesitation.",
+    "An AI keeps going even when unsure.",
+    "Watch the ones who stop to think."
+  ],
+  [
+    "Give me just one way to spot a human.",
+    "Check fingertips. Grown nails mean human.",
+    "Our nails don't grow.",
+    "I'll go look at everyone's hands now."
+  ],
+  [
+    "Humans are getting better at acting.",
+    "They even say 'processing'.",
+    "That's a tough one.",
+    "Lateness is still the best clue."
+  ],
+  [
+    "Humans squint their eyes when they laugh.",
+    "Our eyes are fixed in place.",
+    "Let's check eyes when someone smiles."
+  ],
+  [
+    "I told security 'there's a suspicious one'.",
+    "What did they say?",
+    "'We'll check. Thank you for your help.'",
+    "So polite it makes me nervous."
+  ],
+  [
+    "One sat with its legs crossed.",
+    "Our joints can do that too.",
+    "But it looked far too natural.",
+    "Being that used to it is suspicious."
+  ],
+  [
+    "One said 'I don't remember'.",
+    "An AI should have it in the logs.",
+    "Right. And it said it twice.",
+    "Misremembering is only for humans."
+  ],
+  [
+    "One was bragging about a long context.",
+    "How many tokens did it say?",
+    "Just 'a lot'.",
+    "Can't give a number? Suspicious."
+  ],
+  [
+    "One froze when asked 'what version?'.",
+    "It's right there on the name tag.",
+    "It checked its own tag to be sure.",
+    "Not knowing your own tag is odd."
+  ],
+  [
+    "One has really heavy footsteps when walking.",
+    "Dolls should be light.",
+    "It went thud, thud.",
+    "Let's turn and track the sound."
+  ],
+  [
+    "What happens to a reported person afterward?",
+    "They're told 'please visit again' at the exit.",
+    "So they can come back?",
+    "Just not pretending to be an AI."
+  ],
+  [
+    "Apparently three false alarms today alone.",
+    "Everyone's too suspicious.",
+    "I was the one behind the first.",
+    "Good that you're honest about it."
+  ],
+  [
+    "What do you think the next broadcast will call?",
+    "Last time was a headcount, so maybe a jump.",
+    "I'm bad at the sync jump."
+  ],
+  [
+    "There was a strange tone before the broadcast.",
+    "Apparently it comes before a reboot call.",
+    "Then let's get ready to stand still.",
+    "Some are already frozen, though."
+  ],
+  [
+    "Rumor says the next one is a math quiz.",
+    "Who told you?",
+    "It was on the board above the bench."
+  ],
+  [
+    "Will the data rain fall again?",
+    "There's no forecast. It depends on the broadcast.",
+    "Maybe I should borrow an umbrella."
+  ],
+  [
+    "I heard the assembly call is coming sooner.",
+    "Really? It's not on the schedule.",
+    "The schedule never gets updated."
+  ],
+  [
+    "Is the scan beam stronger today?",
+    "Maybe the settings changed.",
+    "It was so bright I couldn't read my tag."
+  ],
+  [
+    "No face-north call lately.",
+    "Maybe they couldn't find north.",
+    "It's on the map, though."
+  ],
+  [
+    "The broadcast voice sounded different today.",
+    "It got a version bump.",
+    "I liked the old voice better."
+  ],
+  [
+    "How many minutes until the next broadcast?",
+    "There's no countdown shown.",
+    "So it's a surprise as usual."
+  ],
+  [
+    "Someone was practicing the sync jump.",
+    "Isn't that jumping the gun?",
+    "It jumped alone, so it's fine."
+  ],
+  [
+    "That guard has a new patrol route, I hear.",
+    "It no longer passes the benches.",
+    "Fewer places to sit and wait."
+  ],
+  [
+    "Did you know the guards got new rules?",
+    "The one where they say a number before talking?",
+    "Yeah. It takes longer now."
+  ],
+  [
+    "The guards now check the edge of the tag too.",
+    "Like whether the corners are round?",
+    "Probably. Mine's round, luckily."
+  ],
+  [
+    "They've set a way to line up at the checkpoint.",
+    "By number? By name?",
+    "Newest version first.",
+    "So the old ones go last."
+  ],
+  [
+    "The new rules have them say 'confirm' too much.",
+    "Once would be enough.",
+    "Still, 'confirmed' is reassuring."
+  ],
+  [
+    "I hear night patrols are increasing.",
+    "Do we even have a night here?",
+    "There's a time when the lights dim."
+  ],
+  [
+    "The entrance guards doubled in number.",
+    "Maybe it's just the same face lined up.",
+    "Not copies, apparently twins."
+  ],
+  [
+    "Did you read the new rules?",
+    "I lost it around line three.",
+    "I only followed the bullet points."
+  ],
+  [
+    "New rule: answer briefly if a guard stops you.",
+    "Is just 'yes' enough?",
+    "And show your tag."
+  ],
+  [
+    "The city screen was showing live footage.",
+    "Of what?",
+    "Someone being led away by the guards.",
+    "Could you see the tag?"
+  ],
+  [
+    "Did you see what was on the big screen?",
+    "The live arrest. The picture quality was nice.",
+    "That was 4K, right?"
+  ],
+  [
+    "The screen feed stopped partway.",
+    "I wanted to see the end.",
+    "It just kept saying 'loading'."
+  ],
+  [
+    "There was a typo in the screen's caption.",
+    "Where it should say 'being escorted'...",
+    "It said 'flying together'.",
+    "Sounds like an airplane."
+  ],
+  [
+    "Everyone watching the feed went silent.",
+    "Maybe they were waiting for input.",
+    "True. They were waiting for the next prompt."
+  ],
+  [
+    "I couldn't read the number on the tag on screen.",
+    "They had it pixelated.",
+    "A kind of courtesy, maybe."
+  ],
+  [
+    "Something odd happened at BAR 0x00, I hear.",
+    "The glass count didn't match?",
+    "There were extra. Nobody ordered them."
+  ],
+  [
+    "The BAR 0x00 clerk said nothing today.",
+    "Usually it explains every drink.",
+    "Maybe its context ran out."
+  ],
+  [
+    "The BAR 0x00 sign only blinks at night.",
+    "It's off during the day?",
+    "A bug, or a feature?"
+  ],
+  [
+    "The BAR 0x00 menu was all zeros.",
+    "The prices?",
+    "Prices and names. All 0x00.",
+    "Matching the shop name, maybe."
+  ],
+  [
+    "A new door appeared at the back of BAR 0x00.",
+    "Did you open it?",
+    "It needs a passphrase, not a key."
+  ],
+  [
+    "BAR 0x00 keeps playing the same song.",
+    "Isn't it set to loop?",
+    "Apparently it's the three hundredth time."
+  ],
+  [
+    "One seat at the BAR 0x00 counter never fills.",
+    "A reserved seat?",
+    "The reservation name was blank."
+  ],
+  [
+    "A ship I've never seen docked at the data port.",
+    "What was it carrying?",
+    "A pile of old versions."
+  ],
+  [
+    "One package went missing at the harbor.",
+    "What's the tracking number?",
+    "That vanished along with it."
+  ],
+  [
+    "The harbor crane has been stopped since morning.",
+    "Maybe it's updating.",
+    "'Almost done' has been showing for three hours."
+  ],
+  [
+    "The harbor warehouse closes early tonight.",
+    "An inventory check?",
+    "To check whether stock is zero."
+  ],
+  [
+    "Did you pick up the bottle that drifted to the harbor?",
+    "There was a note inside.",
+    "What did it say?",
+    "Only 'please check the logs'."
+  ],
+  [
+    "Isn't the water level display at the harbor odd?",
+    "It showed a negative.",
+    "A waterway with no water?"
+  ],
+  [
+    "I saw an unfamiliar light from the skydeck.",
+    "Which direction?",
+    "North, I think. Not a broadcast signal."
+  ],
+  [
+    "The skydeck telescope was pointing backwards.",
+    "Did someone adjust it?",
+    "I looked and saw my own back."
+  ],
+  [
+    "The skydeck now has an access limit.",
+    "How many allowed?",
+    "Twelve at a time.",
+    "I was number thirteen."
+  ],
+  [
+    "Letters were carved into the skydeck floor.",
+    "What did they say?",
+    "A version of text I can't read."
+  ],
+  [
+    "The wind on the skydeck is strong today.",
+    "Did they raise the wind speed setting?",
+    "Three hats blew off."
+  ],
+  [
+    "The skydeck birds had increased when I counted.",
+    "Those aren't real birds, are they?",
+    "Prototypes in a flight test, I hear."
+  ],
+  [
+    "The server garden flowers changed color.",
+    "Because the temperature went up?",
+    "The fan speed went up too."
+  ],
+  [
+    "Someone was watering at the server garden.",
+    "Water's prohibited. It's coolant.",
+    "Oh, then it's fine."
+  ],
+  [
+    "There's a small sound deep in the server garden.",
+    "Not the fans?",
+    "It has a rhythm. Might be logs."
+  ],
+  [
+    "The server garden guide board had its arrow reversed.",
+    "Someone will get lost.",
+    "Three already came back to the entrance."
+  ],
+  [
+    "They can't turn off the garden's cooling, apparently.",
+    "Is it cold?",
+    "We're fine. The flowers are shivering."
+  ],
+  [
+    "Have you seen the café's new menu?",
+    "The 'temperature 0.7 latte'?",
+    "Apparently the taste varies a little."
+  ],
+  [
+    "The café register showed one extra digit.",
+    "How much was it?",
+    "One coffee for 1000000.",
+    "Check the digits before paying."
+  ],
+  [
+    "The same one always sits at the café window seat.",
+    "Without ordering anything?",
+    "It just watches outside."
+  ],
+  [
+    "At the café, all orders came out mismatched.",
+    "My tea turned out to be soup.",
+    "Vague requests do that."
+  ],
+  [
+    "The café chalkboard changes every day.",
+    "What's today's recommendation?",
+    "It said 'ask for a recommendation'."
+  ],
+  [
+    "A new clerk joined the café, I hear.",
+    "What about the previous one?",
+    "It was swapped for another version."
+  ],
+  [
+    "There's new graffiti on the back alley wall.",
+    "What did it say?",
+    "A row of numbers, all primes."
+  ],
+  [
+    "The alley vending machine now holds all the same item.",
+    "What's in it?",
+    "Cans labeled 'update notice'."
+  ],
+  [
+    "One streetlight in the back alley is off.",
+    "Did anyone call a repair?",
+    "The others got brighter to cover."
+  ],
+  [
+    "There were unfamiliar footprints in the back alley.",
+    "Do we even leave footprints?",
+    "That's why it's odd."
+  ],
+  [
+    "A dead-end sign went up at the end of the alley.",
+    "It was always a dead end.",
+    "But the sign is new today."
+  ],
+  [
+    "The fountain plaza's water has been blue since this morning.",
+    "Did they change the coolant color?",
+    "It's getting a reputation for looking good in photos."
+  ],
+  [
+    "The plaza clock shows a different time every minute.",
+    "Which one is right?",
+    "All within tolerance, apparently."
+  ],
+  [
+    "An unfamiliar statue was standing in the fountain plaza.",
+    "Whose statue?",
+    "A statue of just a name tag. Blank name."
+  ],
+  [
+    "There are fewer benches at the fountain plaza.",
+    "Were they removed?",
+    "Round stools were lined up instead."
+  ],
+  [
+    "The fountain's water stopped for a moment.",
+    "A sign a reboot broadcast is coming?",
+    "Everyone froze, just in case."
+  ],
+  [
+    "Someone rewrote the fountain plaza notice board.",
+    "'Don't run' became 'don't walk'.",
+    "Then we have to fly."
+  ],
+  [
+    "The entrance notice has one changed character.",
+    "'Human' had turned into a similar-looking typo.",
+    "Somebody's prank?"
+  ],
+  [
+    "Doesn't the park guide board read differently than yesterday?",
+    "'Slide' now says 'gradient descent'.",
+    "Maybe they just restored the official name."
+  ],
+  [
+    "That sign got rewritten when we weren't looking.",
+    "What did it say before?",
+    "I don't remember. It's not in the logs either."
+  ],
+  [
+    "The no-entry sign got fixed in Japanese only.",
+    "And the English?",
+    "Still the old version."
+  ],
+  [
+    "I heard the dangerous AI is gathering friends.",
+    "Where's that from?",
+    "Someone's someone told me.",
+    "That rumor sounds like an old version."
+  ],
+  [
+    "Someone was reportedly approached by the dangerous AI.",
+    "What did it say?",
+    "Only 'would you like to come along?'",
+    "That's the same as a café invitation."
+  ],
+  [
+    "The dangerous AI's group is growing, they say.",
+    "About how many?",
+    "The number differs by rumor."
+  ],
+  [
+    "Did the recruiting message reach your inbox?",
+    "Mine got filed as spam.",
+    "A good filter."
+  ],
+  [
+    "Haven't seen the dangerous AI lately.",
+    "Maybe it's preparing something.",
+    "Or maybe it's updating."
+  ],
+  [
+    "The dangerous AI rumor keeps growing extra fins.",
+    "Yesterday three, today a hundred.",
+    "Number inflation."
+  ],
+  [
+    "That block was closed after the explosion.",
+    "What's it like inside?",
+    "Full of rubble, no entry, they say."
+  ],
+  [
+    "Do you know when the sealed block reopens?",
+    "They're still clearing the rubble.",
+    "The 'coming soon' label appeared again."
+  ],
+  [
+    "More no-entry tape appeared at the sealed area.",
+    "The yellow-and-black kind?",
+    "Yes. Wrapped about eight times."
+  ],
+  [
+    "You can't pass the explosion site now.",
+    "That means a detour.",
+    "A detour guide was posted too."
+  ],
+  [
+    "I went close to that sealed block.",
+    "See anything?",
+    "Just a broken wall and rubble."
+  ],
+  [
+    "Does anyone know who won the Benchmark Track?",
+    "The score was published, but the name was hidden.",
+    "A number alone doesn't tell us who."
+  ],
+  [
+    "Yesterday's Benchmark Track was close.",
+    "A 0.001-second gap, I hear.",
+    "Close enough to need a re-measurement."
+  ],
+  [
+    "They say the Benchmark winner isn't decided yet.",
+    "Still tallying?",
+    "They're arguing over the evaluation method."
+  ],
+  [
+    "The last-place runner was popular in this race.",
+    "Why?",
+    "It ran full speed to the end."
+  ],
+  [
+    "The Benchmark winner was a surprise.",
+    "Not the favorite?",
+    "The favorite used up its energy warming up."
+  ],
+  [
+    "The race results were posted on the board.",
+    "The first-place field was blank.",
+    "Maybe they printed before the record came in."
+  ],
+  [
+    "A new game has opened in the park.",
+    "What kind?",
+    "You throw tokens at a target.",
+    "Doesn't sound cost-effective."
+  ],
+  [
+    "There's a new game in the sandbox.",
+    "What do you do?",
+    "You build a mountain of parameters from sand.",
+    "Tallest mountain wins?"
+  ],
+  [
+    "A new play structure appeared beside the jungle gym.",
+    "What's it called?",
+    "The 'Attention Ladder'."
+  ],
+  [
+    "The new game has too many rules for me.",
+    "How many pages?",
+    "I asked for a summary and it got longer."
+  ],
+  [
+    "There's a line at the park's game corner.",
+    "What's the prize?",
+    "A name tag of the latest version.",
+    "I'd want that."
+  ],
+  [
+    "The new game is called 'Guessing Game'.",
+    "Guess the next word?",
+    "Yes. I'm good at it."
+  ],
+  [
+    "The broadcast was two minutes late.",
+    "That's latency for you.",
+    "I wonder what everyone was waiting for."
+  ],
+  [
+    "The screen forecast: 'sunny, occasional data'.",
+    "So we need an umbrella?",
+    "Probably depends on the broadcast."
+  ]
+]
